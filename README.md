@@ -25,7 +25,7 @@ JavaScript – Logic and interactivity
 
 Clone the repository
 
-git clone https://github.com//.git
+git clone https://github.com/KeerthikaRajpurohit/todo_list
 
 cd
 
